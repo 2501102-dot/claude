@@ -1,0 +1,9 @@
+ {
+    "env":{
+        "ANTHROPIC_AUTH_TOKEN": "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",
+        "ANTHROPIC_BASE_URL": "https://openrouter.ai/api",
+        "ANTHROPIC_DEFAULT_HAIKU_MODEL": "nvidia/nemotron-3-super-120b-a12b:free",
+        "ANTHROPIC_DEFAULT_OPUS_MODEL": "nvidia/nemotron-3-super-120b-a12b:free",
+        "ANTHROPIC_DEFAULT_SONNET_MODEL": "nvidia/nemotron-3-super-120b-a12b:free"
+    }
+ } 
